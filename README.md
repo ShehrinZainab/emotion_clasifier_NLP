@@ -9,8 +9,8 @@ A multiclass text classification project that predicts the **emotion** expressed
 - **Classes:** anger, empty, enthusiasm, fun, happiness, hate, love, neutral, relief, sadness, surprise
 - **Input column:** `text`
 - **Target column:** `emotion`
-- **Dataset source:** Kaggle (source)
- Streamlit_app_link : https://emotionclasifiernlp.streamlit.app
+- **Dataset source:** https://www.kaggle.com/datasets/prajwalnayakat/text-emotion
+-**Streamlit_app_link:** https://emotionclasifiernlp.streamlit.app
 
 ## Methodology
 1. **Preprocessing:** lowercasing, removing URLs, mentions, HTML tags, digits, punctuation and emojis, and removing stopwords (negations like "not" are kept)
